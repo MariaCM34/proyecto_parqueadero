@@ -1,0 +1,31 @@
+# Secuencia de placas para el modo demo del cliente.
+# Una placa por linea, formato AAA000 (DEC-T-03).
+#
+# Esta es exactamente la secuencia que ClienteGenerador embebe en codigo
+# (src/cliente/cliente_generador.cpp). Con capacidad = 3 produce los tres
+# tipos de evento en orden conocido, util para la sustentacion:
+#
+#   1. ABC123  Entrada    (celda 1 ocupada)
+#   2. DEF456  Entrada    (celda 2 ocupada)
+#   3. GHI789  Entrada    (celda 3 ocupada)
+#   4. JKL012  Rechazado  (parqueadero lleno)
+#   5. ABC123  Salida     (libera celda 1)
+#   6. MNO345  Entrada    (ocupa celda 1)
+#   7. PQR678  Rechazado  (parqueadero lleno)
+#   8. DEF456  Salida     (libera celda 2)
+#   9. STU901  Entrada    (ocupa celda 2)
+#  10. VWX234  Rechazado  (parqueadero lleno)
+#
+# Con capacidad >= 5 todas las nuevas entran y dos placas
+# (ABC123, DEF456) se reciclan via Salida + Entrada.
+
+ABC123
+DEF456
+GHI789
+JKL012
+ABC123
+MNO345
+PQR678
+DEF456
+STU901
+VWX234

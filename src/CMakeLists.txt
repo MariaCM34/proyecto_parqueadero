@@ -1,0 +1,5 @@
+add_subdirectory(nucleo)
+add_subdirectory(red)
+add_subdirectory(cliente)
+add_subdirectory(servidor)
+add_subdirectory(swig)
